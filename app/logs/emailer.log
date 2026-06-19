@@ -1,0 +1,1483 @@
+2026-05-08 14:12:44,673 [INFO] app.main: Starting Emailer API...
+2026-05-08 14:12:44,673 [INFO] app.main: Starting Emailer API...
+2026-05-08 14:12:44,688 [INFO] app.main: Starting Emailer API...
+2026-05-08 14:12:44,704 [INFO] app.main: Starting Emailer API...
+2026-05-08 14:12:44,797 [ERROR] app.database: DB connection failed: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '123@127.0.0.1'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-08 14:12:44,805 [ERROR] app.database: DB connection failed: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '123@127.0.0.1'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-08 14:12:44,807 [ERROR] app.database: DB connection failed: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '123@127.0.0.1'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-08 14:12:44,833 [ERROR] app.database: DB connection failed: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '123@127.0.0.1'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-08 14:12:44,957 [INFO] app.main: Background scheduler started
+2026-05-08 14:12:44,959 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 14:12:44,962 [INFO] app.main: Background scheduler started
+2026-05-08 14:12:44,963 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 14:12:44,952 [INFO] app.main: Background scheduler started
+2026-05-08 14:12:44,979 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 14:12:44,985 [INFO] app.main: Background scheduler started
+2026-05-08 14:12:44,985 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 14:13:44,949 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '123@127.0.0.1'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-08 14:13:44,949 [ERROR] app.services.scheduler: Scheduled campaign dispatch failed: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '123@127.0.0.1'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-08 14:13:44,965 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '123@127.0.0.1'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-08 14:13:44,965 [ERROR] app.services.scheduler: Scheduled campaign dispatch failed: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '123@127.0.0.1'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-08 14:13:44,981 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '123@127.0.0.1'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-08 14:13:44,981 [ERROR] app.services.scheduler: Scheduled campaign dispatch failed: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '123@127.0.0.1'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-08 14:15:25,158 [INFO] app.main: Starting Emailer API...
+2026-05-08 14:15:25,269 [INFO] app.main: Background scheduler started
+2026-05-08 14:15:25,269 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 14:15:25,268 [INFO] app.main: Starting Emailer API...
+2026-05-08 14:15:25,279 [INFO] app.main: Starting Emailer API...
+2026-05-08 14:15:25,386 [INFO] app.main: Background scheduler started
+2026-05-08 14:15:25,400 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 14:15:25,402 [INFO] app.main: Background scheduler started
+2026-05-08 14:15:25,402 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 14:16:25,402 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.smtp_servers' doesn't exist")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:16:25,416 [ERROR] app.services.scheduler: Scheduled campaign dispatch failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.campaigns' doesn't exist")
+[SQL: SELECT campaigns.id, campaigns.name, campaigns.subject, campaigns.html_content, campaigns.text_content, campaigns.template_id, campaigns.group_id, campaigns.smtp_rotation, campaigns.smtp_ids, campaigns.status, campaigns.scheduled_at, campaigns.started_at, campaigns.completed_at, campaigns.batch_size, campaigns.batch_delay_sec, campaigns.range_start, campaigns.range_end, campaigns.total_recipients, campaigns.sent_count, campaigns.delivered_count, campaigns.failed_count, campaigns.opened_count, campaigns.clicked_count, campaigns.unsubscribed_count, campaigns.bounced_count, campaigns.track_opens, campaigns.track_clicks, campaigns.created_by, campaigns.created_at, campaigns.updated_at 
+FROM campaigns 
+WHERE campaigns.status = %s AND campaigns.scheduled_at <= %s]
+[parameters: ('scheduled', datetime.datetime(2026, 5, 8, 8, 46, 25, 402636))]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:16:25,475 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.smtp_servers' doesn't exist")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:16:25,493 [ERROR] app.services.scheduler: Scheduled campaign dispatch failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.campaigns' doesn't exist")
+[SQL: SELECT campaigns.id, campaigns.name, campaigns.subject, campaigns.html_content, campaigns.text_content, campaigns.template_id, campaigns.group_id, campaigns.smtp_rotation, campaigns.smtp_ids, campaigns.status, campaigns.scheduled_at, campaigns.started_at, campaigns.completed_at, campaigns.batch_size, campaigns.batch_delay_sec, campaigns.range_start, campaigns.range_end, campaigns.total_recipients, campaigns.sent_count, campaigns.delivered_count, campaigns.failed_count, campaigns.opened_count, campaigns.clicked_count, campaigns.unsubscribed_count, campaigns.bounced_count, campaigns.track_opens, campaigns.track_clicks, campaigns.created_by, campaigns.created_at, campaigns.updated_at 
+FROM campaigns 
+WHERE campaigns.status = %s AND campaigns.scheduled_at <= %s]
+[parameters: ('scheduled', datetime.datetime(2026, 5, 8, 8, 46, 25, 475844))]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:16:25,602 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.smtp_servers' doesn't exist")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:16:25,622 [ERROR] app.services.scheduler: Scheduled campaign dispatch failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.campaigns' doesn't exist")
+[SQL: SELECT campaigns.id, campaigns.name, campaigns.subject, campaigns.html_content, campaigns.text_content, campaigns.template_id, campaigns.group_id, campaigns.smtp_rotation, campaigns.smtp_ids, campaigns.status, campaigns.scheduled_at, campaigns.started_at, campaigns.completed_at, campaigns.batch_size, campaigns.batch_delay_sec, campaigns.range_start, campaigns.range_end, campaigns.total_recipients, campaigns.sent_count, campaigns.delivered_count, campaigns.failed_count, campaigns.opened_count, campaigns.clicked_count, campaigns.unsubscribed_count, campaigns.bounced_count, campaigns.track_opens, campaigns.track_clicks, campaigns.created_by, campaigns.created_at, campaigns.updated_at 
+FROM campaigns 
+WHERE campaigns.status = %s AND campaigns.scheduled_at <= %s]
+[parameters: ('scheduled', datetime.datetime(2026, 5, 8, 8, 46, 25, 603105))]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:17:25,451 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.smtp_servers' doesn't exist")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:17:25,459 [ERROR] app.services.scheduler: Scheduled campaign dispatch failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.campaigns' doesn't exist")
+[SQL: SELECT campaigns.id, campaigns.name, campaigns.subject, campaigns.html_content, campaigns.text_content, campaigns.template_id, campaigns.group_id, campaigns.smtp_rotation, campaigns.smtp_ids, campaigns.status, campaigns.scheduled_at, campaigns.started_at, campaigns.completed_at, campaigns.batch_size, campaigns.batch_delay_sec, campaigns.range_start, campaigns.range_end, campaigns.total_recipients, campaigns.sent_count, campaigns.delivered_count, campaigns.failed_count, campaigns.opened_count, campaigns.clicked_count, campaigns.unsubscribed_count, campaigns.bounced_count, campaigns.track_opens, campaigns.track_clicks, campaigns.created_by, campaigns.created_at, campaigns.updated_at 
+FROM campaigns 
+WHERE campaigns.status = %s AND campaigns.scheduled_at <= %s]
+[parameters: ('scheduled', datetime.datetime(2026, 5, 8, 8, 47, 25, 452254))]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:17:25,497 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.smtp_servers' doesn't exist")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:17:25,503 [ERROR] app.services.scheduler: Scheduled campaign dispatch failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.campaigns' doesn't exist")
+[SQL: SELECT campaigns.id, campaigns.name, campaigns.subject, campaigns.html_content, campaigns.text_content, campaigns.template_id, campaigns.group_id, campaigns.smtp_rotation, campaigns.smtp_ids, campaigns.status, campaigns.scheduled_at, campaigns.started_at, campaigns.completed_at, campaigns.batch_size, campaigns.batch_delay_sec, campaigns.range_start, campaigns.range_end, campaigns.total_recipients, campaigns.sent_count, campaigns.delivered_count, campaigns.failed_count, campaigns.opened_count, campaigns.clicked_count, campaigns.unsubscribed_count, campaigns.bounced_count, campaigns.track_opens, campaigns.track_clicks, campaigns.created_by, campaigns.created_at, campaigns.updated_at 
+FROM campaigns 
+WHERE campaigns.status = %s AND campaigns.scheduled_at <= %s]
+[parameters: ('scheduled', datetime.datetime(2026, 5, 8, 8, 47, 25, 497873))]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:17:25,650 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.smtp_servers' doesn't exist")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:17:25,657 [ERROR] app.services.scheduler: Scheduled campaign dispatch failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.campaigns' doesn't exist")
+[SQL: SELECT campaigns.id, campaigns.name, campaigns.subject, campaigns.html_content, campaigns.text_content, campaigns.template_id, campaigns.group_id, campaigns.smtp_rotation, campaigns.smtp_ids, campaigns.status, campaigns.scheduled_at, campaigns.started_at, campaigns.completed_at, campaigns.batch_size, campaigns.batch_delay_sec, campaigns.range_start, campaigns.range_end, campaigns.total_recipients, campaigns.sent_count, campaigns.delivered_count, campaigns.failed_count, campaigns.opened_count, campaigns.clicked_count, campaigns.unsubscribed_count, campaigns.bounced_count, campaigns.track_opens, campaigns.track_clicks, campaigns.created_by, campaigns.created_at, campaigns.updated_at 
+FROM campaigns 
+WHERE campaigns.status = %s AND campaigns.scheduled_at <= %s]
+[parameters: ('scheduled', datetime.datetime(2026, 5, 8, 8, 47, 25, 650851))]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:17:25,657 [ERROR] app.services.scheduler: Scheduled campaign dispatch failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.campaigns' doesn't exist")
+[SQL: SELECT campaigns.id, campaigns.name, campaigns.subject, campaigns.html_content, campaigns.text_content, campaigns.template_id, campaigns.group_id, campaigns.smtp_rotation, campaigns.smtp_ids, campaigns.status, campaigns.scheduled_at, campaigns.started_at, campaigns.completed_at, campaigns.batch_size, campaigns.batch_delay_sec, campaigns.range_start, campaigns.range_end, campaigns.total_recipients, campaigns.sent_count, campaigns.delivered_count, campaigns.failed_count, campaigns.opened_count, campaigns.clicked_count, campaigns.unsubscribed_count, campaigns.bounced_count, campaigns.track_opens, campaigns.track_clicks, campaigns.created_by, campaigns.created_at, campaigns.updated_at 
+FROM campaigns 
+WHERE campaigns.status = %s AND campaigns.scheduled_at <= %s]
+[parameters: ('scheduled', datetime.datetime(2026, 5, 8, 8, 47, 25, 650851))]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:18:25,475 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.smtp_servers' doesn't exist")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:18:25,483 [ERROR] app.services.scheduler: Scheduled campaign dispatch failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.campaigns' doesn't exist")
+[SQL: SELECT campaigns.id, campaigns.name, campaigns.subject, campaigns.html_content, campaigns.text_content, campaigns.template_id, campaigns.group_id, campaigns.smtp_rotation, campaigns.smtp_ids, campaigns.status, campaigns.scheduled_at, campaigns.started_at, campaigns.completed_at, campaigns.batch_size, campaigns.batch_delay_sec, campaigns.range_start, campaigns.range_end, campaigns.total_recipients, campaigns.sent_count, campaigns.delivered_count, campaigns.failed_count, campaigns.opened_count, campaigns.clicked_count, campaigns.unsubscribed_count, campaigns.bounced_count, campaigns.track_opens, campaigns.track_clicks, campaigns.created_by, campaigns.created_at, campaigns.updated_at 
+FROM campaigns 
+WHERE campaigns.status = %s AND campaigns.scheduled_at <= %s]
+[parameters: ('scheduled', datetime.datetime(2026, 5, 8, 8, 48, 25, 475948))]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:18:25,519 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.smtp_servers' doesn't exist")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:18:25,526 [ERROR] app.services.scheduler: Scheduled campaign dispatch failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.campaigns' doesn't exist")
+[SQL: SELECT campaigns.id, campaigns.name, campaigns.subject, campaigns.html_content, campaigns.text_content, campaigns.template_id, campaigns.group_id, campaigns.smtp_rotation, campaigns.smtp_ids, campaigns.status, campaigns.scheduled_at, campaigns.started_at, campaigns.completed_at, campaigns.batch_size, campaigns.batch_delay_sec, campaigns.range_start, campaigns.range_end, campaigns.total_recipients, campaigns.sent_count, campaigns.delivered_count, campaigns.failed_count, campaigns.opened_count, campaigns.clicked_count, campaigns.unsubscribed_count, campaigns.bounced_count, campaigns.track_opens, campaigns.track_clicks, campaigns.created_by, campaigns.created_at, campaigns.updated_at 
+FROM campaigns 
+WHERE campaigns.status = %s AND campaigns.scheduled_at <= %s]
+[parameters: ('scheduled', datetime.datetime(2026, 5, 8, 8, 48, 25, 519904))]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:18:25,689 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.smtp_servers' doesn't exist")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:18:25,690 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.smtp_servers' doesn't exist")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:18:25,698 [ERROR] app.services.scheduler: Scheduled campaign dispatch failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.campaigns' doesn't exist")
+[SQL: SELECT campaigns.id, campaigns.name, campaigns.subject, campaigns.html_content, campaigns.text_content, campaigns.template_id, campaigns.group_id, campaigns.smtp_rotation, campaigns.smtp_ids, campaigns.status, campaigns.scheduled_at, campaigns.started_at, campaigns.completed_at, campaigns.batch_size, campaigns.batch_delay_sec, campaigns.range_start, campaigns.range_end, campaigns.total_recipients, campaigns.sent_count, campaigns.delivered_count, campaigns.failed_count, campaigns.opened_count, campaigns.clicked_count, campaigns.unsubscribed_count, campaigns.bounced_count, campaigns.track_opens, campaigns.track_clicks, campaigns.created_by, campaigns.created_at, campaigns.updated_at 
+FROM campaigns 
+WHERE campaigns.status = %s AND campaigns.scheduled_at <= %s]
+[parameters: ('scheduled', datetime.datetime(2026, 5, 8, 8, 48, 25, 690751))]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:18:25,699 [ERROR] app.services.scheduler: Scheduled campaign dispatch failed: (pymysql.err.ProgrammingError) (1146, "Table 'emailer_db.campaigns' doesn't exist")
+[SQL: SELECT campaigns.id, campaigns.name, campaigns.subject, campaigns.html_content, campaigns.text_content, campaigns.template_id, campaigns.group_id, campaigns.smtp_rotation, campaigns.smtp_ids, campaigns.status, campaigns.scheduled_at, campaigns.started_at, campaigns.completed_at, campaigns.batch_size, campaigns.batch_delay_sec, campaigns.range_start, campaigns.range_end, campaigns.total_recipients, campaigns.sent_count, campaigns.delivered_count, campaigns.failed_count, campaigns.opened_count, campaigns.clicked_count, campaigns.unsubscribed_count, campaigns.bounced_count, campaigns.track_opens, campaigns.track_clicks, campaigns.created_by, campaigns.created_at, campaigns.updated_at 
+FROM campaigns 
+WHERE campaigns.status = %s AND campaigns.scheduled_at <= %s]
+[parameters: ('scheduled', datetime.datetime(2026, 5, 8, 8, 48, 25, 689616))]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-08 14:21:04,477 [INFO] app.main: Starting Emailer API...
+2026-05-08 14:21:04,575 [INFO] app.main: Starting Emailer API...
+2026-05-08 14:21:04,611 [INFO] app.main: Background scheduler started
+2026-05-08 14:21:04,612 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 14:21:04,613 [INFO] app.main: Starting Emailer API...
+2026-05-08 14:21:04,711 [INFO] app.main: Background scheduler started
+2026-05-08 14:21:04,713 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 14:21:04,727 [INFO] app.main: Background scheduler started
+2026-05-08 14:21:04,727 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 14:21:04,753 [INFO] app.main: Starting Emailer API...
+2026-05-08 14:21:04,875 [INFO] app.main: Background scheduler started
+2026-05-08 14:21:04,876 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 15:01:30,202 [INFO] app.main: Starting Emailer API...
+2026-05-08 15:01:30,233 [INFO] app.main: Starting Emailer API...
+2026-05-08 15:01:30,254 [INFO] app.main: Starting Emailer API...
+2026-05-08 15:01:30,318 [INFO] app.main: Background scheduler started
+2026-05-08 15:01:30,318 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 15:01:30,329 [INFO] app.main: Starting Emailer API...
+2026-05-08 15:01:30,363 [INFO] app.main: Background scheduler started
+2026-05-08 15:01:30,364 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 15:01:30,378 [INFO] app.main: Background scheduler started
+2026-05-08 15:01:30,378 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 15:01:30,422 [INFO] app.main: Background scheduler started
+2026-05-08 15:01:30,423 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 15:03:59,701 [INFO] app.main: Starting Emailer API...
+2026-05-08 15:03:59,782 [INFO] app.main: Starting Emailer API...
+2026-05-08 15:03:59,787 [INFO] app.main: Starting Emailer API...
+2026-05-08 15:03:59,792 [INFO] app.main: Background scheduler started
+2026-05-08 15:03:59,792 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 15:03:59,903 [INFO] app.main: Background scheduler started
+2026-05-08 15:03:59,903 [INFO] app.main: Background scheduler started
+2026-05-08 15:03:59,903 [INFO] app.main: Background scheduler started
+2026-05-08 15:03:59,903 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 15:03:59,903 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 15:03:59,904 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 15:08:00,847 [INFO] app.main: Starting Emailer API...
+2026-05-08 15:08:00,967 [INFO] app.main: Background scheduler started
+2026-05-08 15:08:00,968 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 15:08:01,047 [INFO] app.main: Starting Emailer API...
+2026-05-08 15:08:01,047 [INFO] app.main: Starting Emailer API...
+2026-05-08 15:08:01,056 [INFO] app.main: Starting Emailer API...
+2026-05-08 15:08:01,163 [INFO] app.main: Background scheduler started
+2026-05-08 15:08:01,163 [INFO] app.main: Background scheduler started
+2026-05-08 15:08:01,179 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 15:08:01,179 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 15:08:01,180 [INFO] app.main: Background scheduler started
+2026-05-08 15:08:01,180 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 15:23:01,486 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 15:23:01,487 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 15:23:01,684 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 15:23:01,685 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 15:23:01,704 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 15:23:01,705 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 15:26:00,843 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 15:26:00,844 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 15:38:01,934 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 15:38:01,934 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 15:38:02,086 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 15:38:02,087 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 15:38:02,115 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 15:38:02,116 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 15:41:01,226 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 15:41:01,227 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 16:48:38,868 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 16:48:38,869 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 16:48:42,868 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 16:48:42,868 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 16:48:44,823 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 16:48:44,823 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 16:51:41,363 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 16:51:41,363 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 17:03:39,233 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 17:03:39,233 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 17:03:43,210 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 17:03:43,211 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 17:03:45,180 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 17:03:45,181 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 17:06:41,753 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 17:06:41,754 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 17:32:02,633 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 17:32:02,633 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 17:32:02,634 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 17:32:02,634 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 17:32:02,635 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 17:35:02,707 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 17:35:02,708 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 17:40:48,549 [INFO] app.main: Starting Emailer API...
+2026-05-08 17:40:48,558 [INFO] app.main: Starting Emailer API...
+2026-05-08 17:40:48,603 [INFO] app.main: Starting Emailer API...
+2026-05-08 17:40:48,649 [INFO] app.main: Starting Emailer API...
+2026-05-08 17:40:48,672 [INFO] app.main: Background scheduler started
+2026-05-08 17:40:48,673 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 17:40:48,685 [INFO] app.main: Background scheduler started
+2026-05-08 17:40:48,686 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 17:40:48,715 [INFO] app.main: Background scheduler started
+2026-05-08 17:40:48,716 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 17:40:48,759 [INFO] app.main: Background scheduler started
+2026-05-08 17:40:48,759 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 17:44:45,851 [INFO] app.main: Starting Emailer API...
+2026-05-08 17:44:45,910 [INFO] app.main: Starting Emailer API...
+2026-05-08 17:44:45,939 [INFO] app.main: Starting Emailer API...
+2026-05-08 17:44:45,968 [INFO] app.main: Background scheduler started
+2026-05-08 17:44:45,968 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 17:44:46,019 [INFO] app.main: Background scheduler started
+2026-05-08 17:44:46,019 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 17:44:46,019 [INFO] app.main: Background scheduler started
+2026-05-08 17:44:46,019 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 17:44:46,082 [INFO] app.main: Starting Emailer API...
+2026-05-08 17:44:46,200 [INFO] app.main: Background scheduler started
+2026-05-08 17:44:46,200 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 17:50:23,673 [INFO] app.main: Starting Emailer API...
+2026-05-08 17:50:23,790 [INFO] app.main: Background scheduler started
+2026-05-08 17:50:23,790 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 17:50:23,901 [INFO] app.main: Starting Emailer API...
+2026-05-08 17:50:23,924 [INFO] app.main: Starting Emailer API...
+2026-05-08 17:50:23,958 [INFO] app.main: Starting Emailer API...
+2026-05-08 17:50:24,040 [INFO] app.main: Background scheduler started
+2026-05-08 17:50:24,040 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 17:50:24,070 [INFO] app.main: Background scheduler started
+2026-05-08 17:50:24,071 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 17:50:24,117 [INFO] app.main: Background scheduler started
+2026-05-08 17:50:24,118 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 17:54:38,268 [INFO] app.main: Starting Emailer API...
+2026-05-08 17:54:38,268 [INFO] app.main: Starting Emailer API...
+2026-05-08 17:54:38,301 [INFO] app.main: Starting Emailer API...
+2026-05-08 17:54:38,337 [INFO] app.main: Starting Emailer API...
+2026-05-08 17:54:38,368 [INFO] app.main: Background scheduler started
+2026-05-08 17:54:38,381 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 17:54:38,383 [INFO] app.main: Background scheduler started
+2026-05-08 17:54:38,384 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 17:54:38,402 [INFO] app.main: Background scheduler started
+2026-05-08 17:54:38,402 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 17:54:38,453 [INFO] app.main: Background scheduler started
+2026-05-08 17:54:38,456 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 18:09:38,708 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 18:09:38,709 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 18:09:54,416 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 18:09:54,417 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 18:10:09,751 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 18:10:09,752 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 18:24:39,063 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 18:24:39,064 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 18:24:54,769 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 18:24:54,770 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 18:25:10,163 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 18:25:10,164 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 19:52:30,409 [INFO] app.main: Starting Emailer API...
+2026-05-08 19:52:30,461 [INFO] app.main: Starting Emailer API...
+2026-05-08 19:52:30,486 [INFO] app.main: Starting Emailer API...
+2026-05-08 19:52:30,528 [INFO] app.main: Background scheduler started
+2026-05-08 19:52:30,529 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 19:52:30,537 [INFO] app.main: Starting Emailer API...
+2026-05-08 19:52:30,605 [INFO] app.main: Background scheduler started
+2026-05-08 19:52:30,606 [INFO] app.main: Background scheduler started
+2026-05-08 19:52:30,606 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 19:52:30,606 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 19:52:30,668 [INFO] app.main: Background scheduler started
+2026-05-08 19:52:30,669 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:07:31,008 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 20:07:31,009 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 20:07:31,109 [INFO] app.services.smtp_service: SMTP health check complete for 0 servers
+2026-05-08 20:07:31,109 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 20:20:16,804 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:20:17,222 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:20:17,547 [INFO] app.main: Background scheduler started
+2026-05-08 20:20:17,548 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:20:17,545 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:20:17,561 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:20:17,748 [INFO] app.main: Background scheduler started
+2026-05-08 20:20:17,749 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:20:17,771 [INFO] app.main: Background scheduler started
+2026-05-08 20:20:17,772 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:20:17,810 [INFO] app.main: Background scheduler started
+2026-05-08 20:20:17,810 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:28:45,176 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:28:45,214 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:28:45,266 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:28:45,278 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:28:45,323 [INFO] app.main: Background scheduler started
+2026-05-08 20:28:45,325 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:28:45,369 [INFO] app.main: Background scheduler started
+2026-05-08 20:28:45,370 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:28:45,405 [INFO] app.main: Background scheduler started
+2026-05-08 20:28:45,405 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:28:45,426 [INFO] app.main: Background scheduler started
+2026-05-08 20:28:45,427 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:36:12,627 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:36:12,730 [INFO] app.main: Background scheduler started
+2026-05-08 20:36:12,730 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:36:12,801 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:36:12,861 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:36:12,895 [INFO] app.main: Background scheduler started
+2026-05-08 20:36:12,895 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:36:12,900 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:36:12,966 [INFO] app.main: Background scheduler started
+2026-05-08 20:36:12,966 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:36:12,999 [INFO] app.main: Background scheduler started
+2026-05-08 20:36:12,999 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:41:08,963 [INFO] app.services.scheduler: Scheduler loop cancelled � shutting down
+2026-05-08 20:41:08,963 [INFO] app.main: Emailer API shut down cleanly
+2026-05-08 20:41:08,964 [INFO] app.main: Emailer API shut down cleanly
+2026-05-08 20:41:08,978 [INFO] app.services.scheduler: Scheduler loop cancelled � shutting down
+2026-05-08 20:41:08,979 [INFO] app.services.scheduler: Scheduler loop cancelled � shutting down
+2026-05-08 20:41:08,979 [INFO] app.main: Emailer API shut down cleanly
+2026-05-08 20:41:08,979 [INFO] app.main: Emailer API shut down cleanly
+2026-05-08 20:41:19,283 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:41:19,374 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:41:19,375 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:41:19,386 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:41:19,391 [INFO] app.main: Background scheduler started
+2026-05-08 20:41:19,391 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:41:19,434 [INFO] app.main: Background scheduler started
+2026-05-08 20:41:19,434 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:41:19,437 [INFO] app.main: Background scheduler started
+2026-05-08 20:41:19,438 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:41:19,466 [INFO] app.main: Background scheduler started
+2026-05-08 20:41:19,466 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:45:37,410 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:45:37,474 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:45:37,479 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:45:37,513 [INFO] app.main: Background scheduler started
+2026-05-08 20:45:37,514 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:45:37,575 [INFO] app.main: Background scheduler started
+2026-05-08 20:45:37,575 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:45:37,575 [INFO] app.main: Background scheduler started
+2026-05-08 20:45:37,575 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:45:37,590 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:45:37,704 [INFO] app.main: Background scheduler started
+2026-05-08 20:45:37,705 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:53:40,897 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:53:41,022 [INFO] app.main: Background scheduler started
+2026-05-08 20:53:41,024 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:53:41,052 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:53:41,068 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:53:41,070 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:53:41,170 [INFO] app.main: Background scheduler started
+2026-05-08 20:53:41,184 [INFO] app.main: Background scheduler started
+uler started
+2026-05-08 20:53:41,200 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:53:41,200 [INFO] app.main: Background scheduler started
+2026-05-08 20:53:41,200 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:58:26,890 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:58:27,186 [INFO] app.main: Background scheduler started
+2026-05-08 20:58:27,188 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:58:27,209 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:58:27,242 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:58:27,265 [INFO] app.main: Starting Emailer API...
+2026-05-08 20:58:27,436 [INFO] app.main: Background scheduler started
+2026-05-08 20:58:27,436 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:58:27,484 [INFO] app.main: Background scheduler started
+2026-05-08 20:58:27,484 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:58:27,520 [INFO] app.main: Background scheduler started
+2026-05-08 20:58:27,522 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 20:58:43,965 [ERROR] app.services.smtp_service: SMTP test failed (smtp.its.hpecorp.net): The SMTP AUTH extension is not supported by this server.
+2026-05-08 21:00:18,739 [INFO] app.main: Starting Emailer API...
+2026-05-08 21:00:18,849 [INFO] app.main: Background scheduler started
+2026-05-08 21:00:18,850 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 21:00:18,892 [INFO] app.main: Starting Emailer API...
+2026-05-08 21:00:18,970 [INFO] app.main: Starting Emailer API...
+2026-05-08 21:00:19,035 [INFO] app.main: Background scheduler started
+2026-05-08 21:00:19,036 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 21:00:19,098 [INFO] app.main: Background scheduler started
+2026-05-08 21:00:19,096 [INFO] app.main: Starting Emailer API...
+2026-05-08 21:00:19,101 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 21:00:19,226 [INFO] app.main: Background scheduler started
+2026-05-08 21:00:19,226 [INFO] app.services.scheduler: Background scheduler started
+2026-05-08 21:05:12,537 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-08 21:15:47,571 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-08 21:15:47,849 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-08 21:15:47,850 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 21:15:49,563 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-08 21:15:49,839 [ERROR] app.services.scheduler: SMTP health check failed: (pymysql.err.OperationalError) (1020, "Record has changed since last read in table 'smtp_servers'")
+[SQL: UPDATE smtp_servers SET last_health_check=%s, updated_at=now() WHERE smtp_servers.id = %s]
+[parameters: (datetime.datetime(2026, 5, 8, 15, 45, 49, 826759), 1)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-08 21:16:04,650 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-08 21:16:04,923 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-08 21:16:04,924 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 21:16:19,756 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-08 21:16:20,042 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-08 21:16:20,042 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 21:30:52,741 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-08 21:30:53,019 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-08 21:30:53,020 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 21:31:09,806 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-08 21:31:10,081 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-08 21:31:10,082 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 21:32:02,924 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-08 21:32:03,202 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-08 21:32:03,203 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 21:38:02,903 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-08 21:38:03,174 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-08 21:38:03,175 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 23:52:27,311 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-08 23:52:27,701 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-08 23:52:27,701 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-08 23:52:27,703 [ERROR] app.services.scheduler: SMTP health check failed: (pymysql.err.OperationalError) (1020, "Record has changed since last read in table 'smtp_servers'")
+[SQL: UPDATE smtp_servers SET last_health_check=%s, updated_at=now() WHERE smtp_servers.id = %s]
+[parameters: (datetime.datetime(2026, 5, 8, 18, 22, 27, 659737), 1)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-08 23:58:54,854 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-08 23:58:55,127 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-08 23:58:55,127 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 00:00:53,187 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-09 00:00:53,459 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 00:00:53,460 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 00:07:32,639 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-09 00:07:32,914 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 00:07:32,915 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 00:08:07,683 [ERROR] app.services.smtp_service: SMTP test failed (smtp.its.hpecorp.net): Timed out connecting to smtp.its.hpecorp.net on port 25
+2026-05-09 00:08:07,694 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 00:08:07,695 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 00:14:00,575 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-09 00:14:00,916 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 00:14:00,917 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 00:15:06,910 [INFO] app.main: Starting Emailer API...
+2026-05-09 00:15:06,990 [INFO] app.main: Starting Emailer API...
+2026-05-09 00:15:07,013 [INFO] app.main: Background scheduler started
+2026-05-09 00:15:07,014 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 00:15:07,055 [INFO] app.main: Starting Emailer API...
+2026-05-09 00:15:07,106 [INFO] app.main: Background scheduler started
+2026-05-09 00:15:07,106 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 00:15:07,153 [INFO] app.main: Background scheduler started
+2026-05-09 00:15:07,154 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 00:15:07,229 [INFO] app.main: Starting Emailer API...
+2026-05-09 00:15:07,338 [INFO] app.main: Background scheduler started
+2026-05-09 00:15:07,338 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 00:23:01,590 [INFO] app.main: Starting Emailer API...
+2026-05-09 00:23:01,674 [INFO] app.main: Background scheduler started
+2026-05-09 00:23:01,674 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 00:23:01,706 [INFO] app.main: Starting Emailer API...
+2026-05-09 00:23:01,801 [INFO] app.main: Background scheduler started
+2026-05-09 00:23:01,801 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 00:23:01,801 [INFO] app.main: Starting Emailer API...
+2026-05-09 00:23:01,909 [INFO] app.main: Background scheduler started
+2026-05-09 00:23:01,909 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 00:23:01,909 [INFO] app.main: Starting Emailer API...
+2026-05-09 00:23:02,034 [INFO] app.main: Background scheduler started
+2026-05-09 00:23:02,034 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 00:24:01,704 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:24:01,863 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:24:01,975 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:24:02,037 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:25:37,386 [INFO] app.main: Starting Emailer API...
+2026-05-09 00:25:37,470 [INFO] app.main: Starting Emailer API...
+2026-05-09 00:25:37,488 [INFO] app.main: Background scheduler started
+2026-05-09 00:25:37,489 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 00:25:37,518 [INFO] app.main: Starting Emailer API...
+2026-05-09 00:25:37,524 [INFO] app.main: Starting Emailer API...
+2026-05-09 00:25:37,581 [INFO] app.main: Background scheduler started
+2026-05-09 00:25:37,583 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 00:25:37,630 [INFO] app.main: Background scheduler started
+2026-05-09 00:25:37,630 [INFO] app.main: Background scheduler started
+2026-05-09 00:25:37,631 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 00:25:37,631 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 00:26:37,521 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:26:37,649 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:26:37,691 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:26:37,693 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:27:37,545 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:27:37,692 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:27:37,724 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:28:07,313 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:28:37,580 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:28:37,732 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:28:37,762 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:29:07,341 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:29:37,761 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:29:37,808 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:30:07,364 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:30:37,796 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:30:37,858 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:30:38,308 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:31:07,406 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:31:37,827 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:31:37,907 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:31:38,342 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:32:07,428 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:32:37,856 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:32:37,951 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:32:40,313 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:33:07,462 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:33:37,881 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:33:37,991 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:33:40,348 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:34:07,468 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:34:37,919 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:34:38,049 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:34:42,317 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:35:07,491 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:35:37,963 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:35:38,094 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:35:42,357 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:36:07,521 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:36:37,988 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:36:38,151 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:36:42,378 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:37:07,563 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:37:38,008 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:37:38,215 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:37:42,402 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:38:07,590 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:38:38,249 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:38:42,433 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:38:46,311 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:39:07,611 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:39:38,295 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:39:42,475 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:39:46,356 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:40:42,508 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:40:46,386 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:40:46,406 [ERROR] app.services.scheduler: SMTP health check failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:40:48,325 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:40:48,352 [ERROR] app.services.scheduler: SMTP health check failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:41:42,523 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:41:42,536 [ERROR] app.services.scheduler: SMTP health check failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:41:46,442 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:41:48,369 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:41:49,329 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:42:42,556 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:42:46,490 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:42:48,383 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:42:49,374 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:42:49,403 [ERROR] app.services.scheduler: SMTP health check failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:43:42,584 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:43:46,520 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:43:48,459 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:43:49,425 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:44:42,624 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:44:46,568 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:44:48,491 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:44:49,475 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:45:42,655 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:45:46,595 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:45:48,512 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:45:49,514 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:46:42,688 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:46:46,620 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:46:48,535 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:46:49,565 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:47:42,712 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:47:46,638 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:47:49,609 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:47:55,316 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:48:42,741 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:48:46,662 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:48:49,658 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:48:55,355 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:49:42,777 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:49:46,685 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:49:49,697 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:49:55,377 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:50:46,717 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:50:49,738 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:50:55,400 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:50:58,329 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:51:46,743 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:51:49,776 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:51:55,408 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:51:58,366 [ERROR] app.services.scheduler: SMTP counter reset failed: (pymysql.err.OperationalError) (1054, "Unknown column 'smtp_servers.skip_auth' in 'SELECT'")
+[SQL: SELECT smtp_servers.id, smtp_servers.name, smtp_servers.host, smtp_servers.port, smtp_servers.username, smtp_servers.password_enc, smtp_servers.use_tls, smtp_servers.use_ssl, smtp_servers.skip_auth, smtp_servers.from_email, smtp_servers.from_name, smtp_servers.daily_limit, smtp_servers.hourly_limit, smtp_servers.emails_sent_today, smtp_servers.emails_sent_hour, smtp_servers.last_reset_daily, smtp_servers.last_reset_hourly, smtp_servers.priority, smtp_servers.is_active, smtp_servers.health_status, smtp_servers.last_health_check, smtp_servers.last_error, smtp_servers.total_sent, smtp_servers.total_failed, smtp_servers.created_at, smtp_servers.updated_at 
+FROM smtp_servers 
+WHERE smtp_servers.is_active = true]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 00:55:52,205 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-09 00:55:52,546 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 00:55:52,546 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 00:56:10,938 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-09 00:56:11,277 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 00:56:11,278 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 00:57:03,750 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-09 00:57:04,102 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 00:57:04,104 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 00:57:56,303 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-09 00:57:57,605 [ERROR] app.services.scheduler: SMTP health check failed: (pymysql.err.OperationalError) (1020, "Record has changed since last read in table 'smtp_servers'")
+[SQL: UPDATE smtp_servers SET last_health_check=%s, updated_at=now() WHERE smtp_servers.id = %s]
+[parameters: (datetime.datetime(2026, 5, 8, 19, 27, 56, 713872), 1)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 01:04:20,134 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-09 01:04:25,284 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-09 01:11:43,545 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-09 01:11:43,893 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 01:11:43,894 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 01:11:46,955 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-09 01:11:47,289 [ERROR] app.services.scheduler: SMTP health check failed: (pymysql.err.OperationalError) (1020, "Record has changed since last read in table 'smtp_servers'")
+[SQL: UPDATE smtp_servers SET last_health_check=%s, updated_at=now() WHERE smtp_servers.id = %s]
+[parameters: (datetime.datetime(2026, 5, 8, 19, 41, 47, 277376), 1)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 01:12:10,128 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-09 01:12:10,547 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 01:12:10,548 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 01:20:48,264 [INFO] app.main: Starting Emailer API...
+2026-05-09 01:20:48,292 [INFO] app.main: Starting Emailer API...
+2026-05-09 01:20:48,385 [INFO] app.main: Background scheduler started
+2026-05-09 01:20:48,386 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 01:20:48,384 [INFO] app.main: Starting Emailer API...
+2026-05-09 01:20:48,399 [INFO] app.main: Starting Emailer API...
+2026-05-09 01:20:48,417 [INFO] app.main: Background scheduler started
+2026-05-09 01:20:48,417 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 01:20:48,491 [INFO] app.main: Background scheduler started
+2026-05-09 01:20:48,506 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 01:20:48,508 [INFO] app.main: Background scheduler started
+2026-05-09 01:20:48,508 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 01:26:11,045 [INFO] app.main: Starting Emailer API...
+2026-05-09 01:26:11,046 [INFO] app.main: Starting Emailer API...
+2026-05-09 01:26:11,091 [INFO] app.main: Starting Emailer API...
+2026-05-09 01:26:11,114 [INFO] app.main: Database: ✓
+2026-05-09 01:26:11,114 [INFO] app.main: Redis:    ✓
+2026-05-09 01:26:11,114 [INFO] app.main: Redis:    ✓
+2026-05-09 01:26:11,117 [INFO] app.main: Background scheduler started
+2026-05-09 01:26:11,117 [INFO] app.main: Background scheduler started
+2026-05-09 01:26:11,118 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 01:26:11,118 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 01:26:11,138 [INFO] app.services.scheduler: Scheduler loop cancelled — shutting down
+2026-05-09 01:26:11,156 [INFO] app.main: Database: ✓
+2026-05-09 01:26:11,157 [INFO] app.main: Redis:    ✓
+2026-05-09 01:26:11,159 [INFO] app.main: Background scheduler started
+2026-05-09 01:26:11,161 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 01:26:11,194 [INFO] app.main: Starting Emailer API...
+2026-05-09 01:26:11,264 [INFO] app.main: Database: ✓
+2026-05-09 01:26:11,265 [INFO] app.main: Redis:    ✓
+2026-05-09 01:26:11,268 [INFO] app.main: Background scheduler started
+2026-05-09 01:26:11,269 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 01:30:32,035 [INFO] app.main: Starting Emailer API...
+2026-05-09 01:30:32,083 [INFO] app.main: Database: ✓
+2026-05-09 01:30:32,084 [INFO] app.main: Redis:    ✓
+2026-05-09 01:30:32,087 [INFO] app.main: Background scheduler started
+2026-05-09 01:30:32,087 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 01:30:32,133 [INFO] app.main: Starting Emailer API...
+2026-05-09 01:30:32,179 [INFO] app.main: Database: ✓
+2026-05-09 01:30:32,180 [INFO] app.main: Redis:    ✓
+2026-05-09 01:30:32,183 [INFO] app.main: Background scheduler started
+2026-05-09 01:30:32,184 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 01:30:32,362 [INFO] app.main: Starting Emailer API...
+2026-05-09 01:30:32,375 [INFO] app.main: Starting Emailer API...
+2026-05-09 01:30:32,432 [INFO] app.main: Database: ✓
+2026-05-09 01:30:32,433 [INFO] app.main: Redis:    ✓
+2026-05-09 01:30:32,436 [INFO] app.main: Background scheduler started
+2026-05-09 01:30:32,436 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 01:30:32,436 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 01:45:36,014 [INFO] app.main: Starting Emailer API...
+2026-05-09 01:45:36,057 [INFO] app.main: Database: ✓
+2026-05-09 01:45:36,058 [INFO] app.main: Redis:    ✓
+2026-05-09 01:45:36,060 [INFO] app.main: Background scheduler started
+2026-05-09 01:45:36,061 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 01:45:36,077 [INFO] app.main: Starting Emailer API...
+2026-05-09 01:45:36,137 [INFO] app.main: Database: ✓
+2026-05-09 01:45:36,138 [INFO] app.main: Redis:    ✓
+2026-05-09 01:45:36,140 [INFO] app.main: Background scheduler started
+2026-05-09 01:45:36,141 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 01:45:36,145 [INFO] app.main: Starting Emailer API...
+2026-05-09 01:45:36,197 [INFO] app.main: Database: ✓
+2026-05-09 01:45:36,197 [INFO] app.main: Redis:    ✓
+2026-05-09 01:45:36,200 [INFO] app.main: Background scheduler started
+2026-05-09 01:45:36,200 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 01:45:36,253 [INFO] app.main: Starting Emailer API...
+2026-05-09 01:45:36,309 [INFO] app.main: Database: ✓
+2026-05-09 01:45:36,309 [INFO] app.main: Redis:    ✓
+2026-05-09 01:45:36,311 [INFO] app.main: Background scheduler started
+2026-05-09 01:45:36,312 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 02:00:41,585 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 02:00:41,586 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 02:00:45,948 [ERROR] app.services.scheduler: SMTP health check failed: (pymysql.err.OperationalError) (1020, "Record has changed since last read in table 'smtp_servers'")
+[SQL: UPDATE smtp_servers SET last_health_check=%s, updated_at=now() WHERE smtp_servers.id = %s]
+[parameters: (datetime.datetime(2026, 5, 8, 20, 30, 45, 939663), 1)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 02:01:14,947 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 02:01:14,948 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 02:01:24,439 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 02:01:24,440 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 02:07:21,976 [INFO] app.main: Starting Emailer API...
+2026-05-09 02:07:22,308 [INFO] app.main: Database: ✓
+2026-05-09 02:07:22,309 [INFO] app.main: Redis:    ✓
+2026-05-09 02:07:22,312 [INFO] app.main: Background scheduler started
+2026-05-09 02:07:22,313 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 02:07:22,357 [INFO] app.main: Starting Emailer API...
+2026-05-09 02:07:22,458 [INFO] app.main: Database: ✓
+2026-05-09 02:07:22,458 [INFO] app.main: Redis:    ✓
+2026-05-09 02:07:22,462 [INFO] app.main: Background scheduler started
+2026-05-09 02:07:22,463 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 02:07:22,474 [INFO] app.main: Starting Emailer API...
+2026-05-09 02:07:22,544 [INFO] app.main: Database: ✓
+2026-05-09 02:07:22,545 [INFO] app.main: Redis:    ✓
+2026-05-09 02:07:22,548 [INFO] app.main: Background scheduler started
+2026-05-09 02:07:22,548 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 02:07:22,625 [INFO] app.main: Starting Emailer API...
+2026-05-09 02:07:22,695 [INFO] app.main: Database: ✓
+2026-05-09 02:07:22,696 [INFO] app.main: Redis:    ✓
+2026-05-09 02:07:22,698 [INFO] app.main: Background scheduler started
+2026-05-09 02:07:22,698 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 02:45:41,888 [INFO] app.main: Starting Emailer API...
+2026-05-09 02:45:41,892 [INFO] app.main: Starting Emailer API...
+2026-05-09 02:45:41,893 [INFO] app.main: Starting Emailer API...
+2026-05-09 02:45:41,903 [INFO] app.main: Starting Emailer API...
+2026-05-09 02:45:41,934 [INFO] app.main: Database: ✓
+2026-05-09 02:45:41,935 [INFO] app.main: Redis:    ✓
+2026-05-09 02:45:41,937 [INFO] app.main: Database: ✓
+2026-05-09 02:45:41,938 [INFO] app.main: Database: ✓
+2026-05-09 02:45:41,938 [INFO] app.main: Redis:    ✓
+2026-05-09 02:45:41,938 [INFO] app.main: Redis:    ✓
+2026-05-09 02:45:41,947 [INFO] app.main: Database: ✓
+2026-05-09 02:45:41,948 [INFO] app.main: Redis:    ✓
+2026-05-09 02:45:41,955 [INFO] app.main: Background scheduler started
+2026-05-09 02:45:41,956 [INFO] app.main: Background scheduler started
+2026-05-09 02:45:41,956 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 02:45:41,956 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 02:45:41,956 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 02:45:41,966 [INFO] app.main: Background scheduler started
+2026-05-09 02:45:41,966 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 02:45:41,969 [INFO] app.services.scheduler: Scheduler loop cancelled — shutting down
+2026-05-09 02:48:57,087 [INFO] app.main: Starting Emailer API...
+2026-05-09 02:48:57,152 [INFO] app.main: Database: ✓
+2026-05-09 02:48:57,152 [INFO] app.main: Redis:    ✓
+2026-05-09 02:48:57,154 [INFO] app.main: Background scheduler started
+2026-05-09 02:48:57,154 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 03:00:53,794 [INFO] app.main: Starting Emailer API...
+2026-05-09 03:00:53,830 [INFO] app.main: Database: ✓
+2026-05-09 03:00:53,830 [INFO] app.main: Redis:    ✓
+2026-05-09 03:00:53,831 [INFO] app.main: Background scheduler started
+2026-05-09 03:00:53,831 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 03:06:49,268 [INFO] app.services.scheduler: Scheduler loop cancelled — shutting down
+2026-05-09 03:06:49,268 [INFO] app.main: Emailer API shut down cleanly
+2026-05-09 08:49:18,265 [INFO] app.main: Starting Emailer API...
+2026-05-09 08:49:20,311 [ERROR] app.database: DB connection failed: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '127.0.0.1'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 08:49:22,344 [ERROR] app.queues.redis_conn: Redis connection failed: Error 10061 connecting to 127.0.0.1:6379. No connection could be made because the target machine actively refused it.
+2026-05-09 08:49:22,344 [INFO] app.main: Database: ✗
+2026-05-09 08:49:22,344 [INFO] app.main: Redis:    ✗
+2026-05-09 08:51:01,858 [INFO] app.main: Starting Emailer API...
+2026-05-09 08:51:03,886 [ERROR] app.database: DB connection failed: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '127.0.0.1'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-09 08:51:05,917 [ERROR] app.queues.redis_conn: Redis connection failed: Error 10061 connecting to 127.0.0.1:6379. No connection could be made because the target machine actively refused it.
+2026-05-09 08:51:05,918 [INFO] app.main: Database: ✗
+2026-05-09 08:51:05,919 [INFO] app.main: Redis:    ✗
+2026-05-09 08:51:05,919 [CRITICAL] app.main: Cannot connect to the database. Ensure MySQL is running and DATABASE_URL is correct in your .env file. Aborting startup.
+2026-05-09 08:51:41,559 [INFO] app.main: Starting Emailer API...
+2026-05-09 08:51:41,631 [INFO] app.main: Database: ✓
+2026-05-09 08:51:41,631 [INFO] app.main: Redis:    ✓
+2026-05-09 08:51:41,640 [INFO] app.main: Background scheduler started
+2026-05-09 08:51:41,640 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 09:06:48,204 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 09:06:48,205 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 09:14:23,351 [INFO] app.main: Starting Emailer API...
+2026-05-09 09:14:23,379 [INFO] app.main: Database: ✓
+2026-05-09 09:14:23,379 [INFO] app.main: Redis:    ✓
+2026-05-09 09:14:23,380 [INFO] app.main: Background scheduler started
+2026-05-09 09:14:23,381 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 09:16:23,487 [INFO] app.main: Starting Emailer API...
+2026-05-09 09:16:23,535 [INFO] app.main: Database: ✓
+2026-05-09 09:16:23,536 [INFO] app.main: Redis:    ✓
+2026-05-09 09:16:23,539 [INFO] app.main: Background scheduler started
+2026-05-09 09:16:23,539 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 09:18:40,696 [WARNING] app.services.smtp_service: SMTP AUTH unsupported for smtp.its.hpecorp.net, continuing without login
+2026-05-09 09:22:55,102 [INFO] app.main: Starting Emailer API...
+2026-05-09 09:22:55,154 [INFO] app.main: Database: ✓
+2026-05-09 09:22:55,155 [INFO] app.main: Redis:    ✓
+2026-05-09 09:22:55,158 [INFO] app.main: Background scheduler started
+2026-05-09 09:22:55,159 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 09:26:44,286 [INFO] app.main: Starting Emailer API...
+2026-05-09 09:26:44,328 [INFO] app.main: Database: ✓
+2026-05-09 09:26:44,328 [INFO] app.main: Redis:    ✓
+2026-05-09 09:26:44,330 [INFO] app.main: Background scheduler started
+2026-05-09 09:26:44,331 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 09:31:36,610 [INFO] app.main: Starting Emailer API...
+2026-05-09 09:31:36,655 [INFO] app.main: Database: ✓
+2026-05-09 09:31:36,655 [INFO] app.main: Redis:    ✓
+2026-05-09 09:31:36,656 [INFO] app.main: Background scheduler started
+2026-05-09 09:31:36,656 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 09:46:42,632 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 09:46:42,633 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 09:47:10,135 [INFO] app.main: Starting Emailer API...
+2026-05-09 09:47:10,208 [INFO] app.main: Database: ✓
+2026-05-09 09:47:10,209 [INFO] app.main: Redis:    ✓
+2026-05-09 09:47:10,212 [INFO] app.main: Background scheduler started
+2026-05-09 09:47:10,213 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 09:57:48,547 [INFO] app.main: Starting Emailer API...
+2026-05-09 09:57:48,597 [INFO] app.main: Database: ✓
+2026-05-09 09:57:48,598 [INFO] app.main: Redis:    ✓
+2026-05-09 09:57:48,601 [INFO] app.main: Background scheduler started
+2026-05-09 09:57:48,601 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 10:12:54,956 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 10:12:54,956 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 10:28:00,853 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 10:28:00,855 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 10:37:07,576 [INFO] app.main: Starting Emailer API...
+2026-05-09 10:37:07,669 [INFO] app.main: Database: ✓
+2026-05-09 10:37:07,670 [INFO] app.main: Redis:    ✓
+2026-05-09 10:37:07,673 [INFO] app.main: Background scheduler started
+2026-05-09 10:37:07,674 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 10:49:23,048 [INFO] app.main: Starting Emailer API...
+2026-05-09 10:49:23,109 [INFO] app.main: Database: ✓
+2026-05-09 10:49:23,110 [INFO] app.main: Redis:    ✓
+2026-05-09 10:49:23,126 [INFO] app.main: Background scheduler started
+2026-05-09 10:49:23,126 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 10:51:57,301 [INFO] app.main: Starting Emailer API...
+2026-05-09 10:51:57,360 [INFO] app.main: Database: ✓
+2026-05-09 10:51:57,361 [INFO] app.main: Redis:    ✓
+2026-05-09 10:51:57,364 [INFO] app.main: Background scheduler started
+2026-05-09 10:51:57,364 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 10:54:57,510 [INFO] app.services.scheduler: Dispatching scheduled campaign 18: Wiki marketing
+2026-05-09 10:58:12,530 [INFO] app.main: Starting Emailer API...
+2026-05-09 10:58:12,576 [INFO] app.main: Database: ✓
+2026-05-09 10:58:12,576 [INFO] app.main: Redis:    ✓
+2026-05-09 10:58:12,579 [INFO] app.main: Background scheduler started
+2026-05-09 10:58:12,579 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 11:00:12,672 [INFO] app.services.scheduler: Dispatching scheduled campaign 19: Wiki marketing
+2026-05-09 11:13:17,645 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 11:13:17,645 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 11:28:23,122 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 11:28:23,123 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 11:43:28,048 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 11:43:28,048 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 11:58:33,042 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 11:58:33,043 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 12:13:38,136 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 12:13:38,137 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 12:19:56,575 [INFO] app.main: Starting Emailer API...
+2026-05-09 12:19:56,645 [INFO] app.main: Database: ✓
+2026-05-09 12:19:56,645 [INFO] app.main: Redis:    ✓
+2026-05-09 12:19:56,647 [INFO] app.main: Background scheduler started
+2026-05-09 12:19:56,647 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 12:35:02,611 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 12:35:02,611 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 12:36:02,619 [INFO] app.services.scheduler: Dispatching scheduled campaign 20: Wiki marketing
+2026-05-09 12:50:07,673 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 12:50:07,674 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 13:05:12,805 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 13:05:12,806 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 13:20:17,875 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 13:20:17,876 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 13:35:22,886 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 13:35:22,887 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 13:50:27,927 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 13:50:27,927 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 14:05:32,979 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 14:05:32,980 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 14:20:38,019 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 14:20:38,020 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 14:35:43,161 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 14:35:43,162 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 14:50:48,267 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 14:50:48,268 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 15:05:53,288 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 15:05:53,289 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 15:14:04,739 [INFO] app.main: Starting Emailer API...
+2026-05-09 15:14:04,780 [INFO] app.main: Database: ✓
+2026-05-09 15:14:04,781 [INFO] app.main: Redis:    ✓
+2026-05-09 15:14:04,783 [INFO] app.main: Background scheduler started
+2026-05-09 15:14:04,783 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 15:18:22,168 [INFO] app.main: Starting Emailer API...
+2026-05-09 15:18:22,205 [INFO] app.main: Database: ✓
+2026-05-09 15:18:22,205 [INFO] app.main: Redis:    ✓
+2026-05-09 15:18:22,206 [INFO] app.main: Background scheduler started
+2026-05-09 15:18:22,207 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 15:19:28,330 [INFO] app.services.smtp_service: Email sent successfully via smtp.its.hpecorp.net to mravuri@hpe.com
+2026-05-09 15:22:55,793 [INFO] app.services.smtp_service: Email sent successfully via smtp.its.hpecorp.net to mravuri@hpe.com
+2026-05-09 15:31:07,338 [INFO] app.services.smtp_service: Email sent successfully via smtp.its.hpecorp.net to mravuri@hpe.com
+2026-05-09 15:33:27,575 [INFO] app.services.smtp_service: SMTP health check completed for 1 servers
+2026-05-09 15:33:27,576 [INFO] app.services.scheduler: SMTP health check completed
+2026-05-09 15:43:27,571 [INFO] app.main: Starting Emailer API...
+2026-05-09 15:43:27,626 [INFO] app.main: Database: ✓
+2026-05-09 15:43:27,627 [INFO] app.main: Redis:    ✓
+2026-05-09 15:43:27,629 [INFO] app.main: Background scheduler started
+2026-05-09 15:43:27,629 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 15:53:12,193 [INFO] app.main: Starting Emailer API...
+2026-05-09 15:53:12,244 [INFO] app.main: Database: ✓
+2026-05-09 15:53:12,245 [INFO] app.main: Redis:    ✓
+2026-05-09 15:53:12,246 [INFO] app.main: Background scheduler started
+2026-05-09 15:53:12,246 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 16:21:29,878 [INFO] app.main: Starting Emailer API...
+2026-05-09 16:21:29,931 [INFO] app.main: Database: ✓
+2026-05-09 16:21:29,931 [INFO] app.main: Redis:    ✓
+2026-05-09 16:21:29,933 [INFO] app.main: Background scheduler started
+2026-05-09 16:21:29,933 [INFO] app.services.scheduler: Background scheduler started
+2026-05-09 16:23:06,613 [INFO] app.main [-]: Starting Emailer API...
+2026-05-09 16:23:06,648 [INFO] app.main [-]: Database: ✓
+2026-05-09 16:23:06,648 [INFO] app.main [-]: Redis:    ✓
+2026-05-09 16:23:06,658 [INFO] app.main [-]: Background scheduler started
+2026-05-09 16:23:06,658 [INFO] app.services.scheduler [-]: Background scheduler started
+2026-05-09 16:25:00,839 [INFO] app.main [-]: Starting Emailer API...
+2026-05-09 16:25:00,892 [INFO] app.main [-]: Database: ✓
+2026-05-09 16:25:00,892 [INFO] app.main [-]: Redis:    ✓
+2026-05-09 16:25:00,894 [INFO] app.main [-]: Background scheduler started
+2026-05-09 16:25:00,894 [INFO] app.services.scheduler [-]: Background scheduler started
+2026-05-09 16:30:27,344 [INFO] app.services.smtp_service [-]: Email sent successfully via smtp.its.hpecorp.net to mravuri@hpe.com
+2026-05-09 16:40:09,044 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-09 16:40:09,044 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-09 16:55:16,632 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-09 16:55:16,632 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-09 17:10:22,118 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-09 17:10:22,119 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-09 17:18:50,940 [INFO] app.main [-]: Starting Emailer API...
+2026-05-09 17:18:50,988 [INFO] app.main [-]: Database: ✓
+2026-05-09 17:18:50,988 [INFO] app.main [-]: Redis:    ✓
+2026-05-09 17:18:50,990 [INFO] app.main [-]: Background scheduler started
+2026-05-09 17:18:50,991 [INFO] app.services.scheduler [-]: Background scheduler started
+2026-05-09 17:35:58,639 [INFO] app.main [-]: Starting Emailer API...
+2026-05-09 17:35:58,693 [INFO] app.main [-]: Database: ✓
+2026-05-09 17:35:58,693 [INFO] app.main [-]: Redis:    ✓
+2026-05-09 17:35:58,695 [INFO] app.main [-]: Background scheduler started
+2026-05-09 17:35:58,695 [INFO] app.services.scheduler [-]: Background scheduler started
+2026-05-09 17:38:07,777 [INFO] app.services.smtp_service [-]: Email sent successfully via smtp.its.hpecorp.net to mravuri@hpe.com
+2026-05-09 17:47:36,862 [INFO] app.main [-]: Starting Emailer API...
+2026-05-09 17:47:36,931 [INFO] app.main [-]: Database: ✓
+2026-05-09 17:47:36,931 [INFO] app.main [-]: Redis:    ✓
+2026-05-09 17:47:36,933 [INFO] app.main [-]: Background scheduler started
+2026-05-09 17:47:36,934 [INFO] app.services.scheduler [-]: Background scheduler started
+2026-05-09 17:51:06,747 [INFO] app.main [-]: Starting Emailer API...
+2026-05-09 17:51:06,800 [INFO] app.main [-]: Database: ✓
+2026-05-09 17:51:06,800 [INFO] app.main [-]: Redis:    ✓
+2026-05-09 17:51:06,802 [INFO] app.main [-]: Background scheduler started
+2026-05-09 17:51:06,803 [INFO] app.services.scheduler [-]: Background scheduler started
+2026-05-09 18:06:12,006 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-09 18:06:12,006 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-09 18:19:50,437 [INFO] app.services.scheduler [-]: Scheduler loop cancelled — shutting down
+2026-05-09 18:19:50,438 [INFO] app.main [-]: Emailer API shut down cleanly
+2026-05-11 09:45:33,449 [INFO] app.main [-]: Starting Emailer API...
+2026-05-11 09:45:33,520 [INFO] app.main [-]: Database: ✓
+2026-05-11 09:45:33,521 [INFO] app.main [-]: Redis:    ✓
+2026-05-11 09:45:33,523 [INFO] app.main [-]: Background scheduler started
+2026-05-11 09:45:33,523 [INFO] app.services.scheduler [-]: Background scheduler started
+2026-05-11 10:00:39,611 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 10:00:39,611 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 10:15:47,302 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 10:15:47,302 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 10:30:54,915 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 10:30:54,916 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 10:46:00,243 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 10:46:00,243 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 11:01:06,063 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 11:01:06,064 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 11:16:12,389 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 11:16:12,389 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 11:31:18,132 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 11:31:18,132 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 11:46:24,283 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 11:46:24,284 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 12:01:31,861 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 12:01:31,862 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 12:33:07,753 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 12:33:07,753 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 12:48:13,975 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 12:48:13,976 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 13:03:19,097 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 13:03:19,097 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 13:18:24,045 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 13:18:24,046 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 13:33:29,096 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 13:33:29,097 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 13:48:35,281 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 13:48:35,281 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 14:03:40,749 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 14:03:40,750 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 14:40:11,439 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 14:40:11,440 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 14:55:15,567 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-11 14:55:15,568 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-11 14:59:23,664 [INFO] app.services.scheduler [-]: Scheduler loop cancelled — shutting down
+2026-05-11 14:59:23,664 [INFO] app.main [-]: Emailer API shut down cleanly
+2026-05-13 16:25:21,348 [INFO] app.main [-]: Starting Emailer API...
+2026-05-13 16:25:21,395 [INFO] app.main [-]: Database: ✓
+2026-05-13 16:25:21,395 [INFO] app.main [-]: Redis:    ✓
+2026-05-13 16:25:21,398 [INFO] app.main [-]: Background scheduler started
+2026-05-13 16:25:21,398 [INFO] app.services.scheduler [-]: Background scheduler started
+2026-05-13 16:40:27,258 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-13 16:40:27,259 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-13 16:55:32,961 [INFO] app.services.smtp_service [-]: SMTP health check completed for 1 servers
+2026-05-13 16:55:32,962 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-13 16:55:56,366 [INFO] app.services.smtp_service [-]: Email sent successfully via smtp.its.hpecorp.net to mravuri@hpe.com
+2026-05-13 17:10:43,536 [INFO] app.services.smtp_service [-]: SMTP health check completed for 2 servers
+2026-05-13 17:10:43,536 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-13 17:11:21,368 [ERROR] app.services.smtp_service [-]: SMTP test failed (smtp.gmail.com): Error connecting to smtp.gmail.com on port 465: Unexpected EOF received
+2026-05-13 17:25:59,526 [ERROR] app.services.smtp_service [-]: SMTP test failed (smtp.gmail.com): Error connecting to smtp.gmail.com on port 465: Unexpected EOF received
+2026-05-13 17:25:59,541 [INFO] app.services.smtp_service [-]: SMTP health check completed for 2 servers
+2026-05-13 17:25:59,541 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-13 17:41:16,400 [ERROR] app.services.smtp_service [-]: SMTP test failed (smtp.gmail.com): Error connecting to smtp.gmail.com on port 465: Unexpected EOF received
+2026-05-13 17:41:16,430 [INFO] app.services.smtp_service [-]: SMTP health check completed for 2 servers
+2026-05-13 17:41:16,431 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-13 17:56:36,468 [ERROR] app.services.smtp_service [-]: SMTP test failed (smtp.gmail.com): Error connecting to smtp.gmail.com on port 465: Unexpected EOF received
+2026-05-13 17:56:36,482 [INFO] app.services.smtp_service [-]: SMTP health check completed for 2 servers
+2026-05-13 17:56:36,482 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-13 18:11:52,392 [ERROR] app.services.smtp_service [-]: SMTP test failed (smtp.gmail.com): Error connecting to smtp.gmail.com on port 465: Unexpected EOF received
+2026-05-13 18:11:52,408 [INFO] app.services.smtp_service [-]: SMTP health check completed for 2 servers
+2026-05-13 18:11:52,409 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-13 18:27:08,363 [ERROR] app.services.smtp_service [-]: SMTP test failed (smtp.gmail.com): Error connecting to smtp.gmail.com on port 465: Unexpected EOF received
+2026-05-13 18:27:08,401 [INFO] app.services.smtp_service [-]: SMTP health check completed for 2 servers
+2026-05-13 18:27:08,403 [INFO] app.services.scheduler [-]: SMTP health check completed
+2026-05-13 18:30:46,415 [INFO] app.services.scheduler [-]: Scheduler loop cancelled — shutting down
+2026-05-13 18:30:46,416 [INFO] app.main [-]: Emailer API shut down cleanly
+2026-05-27 15:58:25,172 [INFO] app.main [-]: Starting Emailer API...
+2026-05-27 15:58:25,922 [INFO] app.main [-]: Database: ✓
+2026-05-27 15:58:25,923 [INFO] app.main [-]: Redis:    ✓
+2026-05-27 15:58:25,927 [INFO] app.main [-]: Background scheduler started
+2026-05-27 15:58:25,927 [INFO] app.services.scheduler [-]: Background scheduler started
